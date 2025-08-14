@@ -1,0 +1,311 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Lingo Club Newsletter - May 2025</title>
+    <link href="https://fonts.googleapis.com/css2?family=Fredoka+One:wght@400&family=Montserrat:wght@400;700&family=Open+Sans:wght@400;700&display=swap" rel="stylesheet">
+    <style>
+        body {
+            margin: 0;
+            padding: 0;
+            background-color: #fffdf5;
+            font-family: 'Open Sans', Arial, sans-serif;
+            line-height: 1.6;
+            color: #333333;
+        }
+        
+        .email-container {
+            max-width: 800px;
+            margin: 0 auto;
+            background-color: #fffdf5;
+            padding: 20px;
+            padding-bottom: 60px;
+        }
+        
+        .header {
+            position: relative;
+            margin-bottom: 30px;
+            padding-left: 0;
+            margin-left: 0px;
+        }
+        
+        .main-title {
+            font-family: 'Fredoka One', cursive;
+            font-size: 56px;
+            font-weight: 400;
+            color: transparent;
+            -webkit-text-stroke: 3px #5C8C6C;
+            text-stroke: 3px #5C8C6C;
+            margin: 0;
+            text-align: left;
+            line-height: 1.1;
+        }
+        
+        .main-title:last-of-type {
+            color: white;
+            -webkit-text-stroke: none;
+            text-stroke: none;
+            background-color: #5C8C6C;
+            padding: 10px 20px;
+            border-radius: 8px;
+            display: inline-block;
+            margin-top: 10px;
+        }
+        
+        .date {
+            font-family: 'Open Sans', Arial, sans-serif;
+            font-size: 18px;
+            color: #333333;
+            text-align: left;
+            margin: 10px 0 0 0;
+        }
+        
+        .sunflowers {
+            position: absolute;
+            top: 0;
+            right: 0;
+            width: 240px;
+            height: 200px;
+            z-index: 10;
+        }
+        
+        .sunflowers img {
+            width: 100%;
+            height: 100%;
+            object-fit: contain;
+        }
+        
+        .content-wrapper {
+            display: grid;
+            grid-template-columns: 1fr 1fr;
+            gap: 20px;
+            align-items: start;
+        }
+        
+        .left-column {
+            height: 650px;
+            display: flex;
+            flex-direction: column;
+        }
+        
+        .right-column {
+            height: 650px;
+            display: flex;
+            flex-direction: column;
+            position: relative;
+        }
+        
+        .left-column .content-box {
+            flex: 1;
+            margin-bottom: 25px;
+        }
+        
+        .right-column .content-box {
+            flex: 1;
+            margin-bottom: 25px;
+        }
+        
+        .section-banner {
+            background-color: #5C8C6C;
+            color: white;
+            padding: 15px 20px;
+            border-radius: 8px 8px 0 0;
+            font-family: 'Montserrat', sans-serif;
+            font-weight: 700;
+            font-size: 18px;
+            text-align: center;
+        }
+        
+        .content-box {
+            background-color: #fff3de;
+            border: 2px solid #5C8C6C;
+            border-top: none;
+            border-radius: 0 0 8px 8px;
+            padding: 25px;
+            margin-bottom: 25px;
+            flex: 1;
+        }
+        
+        .subsection-title {
+            font-family: 'Montserrat', sans-serif;
+            font-weight: 700;
+            font-size: 16px;
+            color: #365e46;
+            margin: 0 0 15px 0;
+        }
+        
+        .body-text {
+            font-family: 'Open Sans', Arial, sans-serif;
+            font-size: 14px;
+            color: #365e46;
+            margin: 0 0 20px 0;
+            line-height: 1.7;
+        }
+        
+        .proverb {
+            font-family: 'Open Sans', Arial, sans-serif;
+            font-style: italic;
+            font-size: 14px;
+            color: #365e46;
+            margin: 10px 0 5px 0;
+            font-weight: 600;
+        }
+        
+        .translation {
+            font-family: 'Open Sans', Arial, sans-serif;
+            font-style: italic;
+            font-size: 14px;
+            color: #365e46;
+            margin: 5px 0 15px 0;
+            font-weight: 600;
+        }
+        
+        .books-globe-illustration {
+            text-align: center;
+            margin-top: 30px;
+        }
+        
+        .books-globe-illustration img {
+            max-width: 100%;
+            height: auto;
+        }
+        
+        .contact-banner {
+            background-color: #5C8C6C;
+            color: white;
+            padding: 15px 20px;
+            border-radius: 8px 8px 0 0;
+            font-family: 'Open Sans', Arial, sans-serif;
+            font-size: 14px;
+            text-align: center;
+        }
+        
+        .contact-banner .main-text {
+            font-family: 'Montserrat', sans-serif;
+            font-weight: 700;
+            font-size: 18px;
+            display: block;
+            margin-top: 8px;
+        }
+        
+        .chalkboard {
+            background-color: #5C8C6C;
+            border: 3px solid #FFC107;
+            border-top: none;
+            border-radius: 0 0 8px 8px;
+            padding: 25px;
+            margin-bottom: 15px;
+            flex: 1;
+        }
+        
+        .contact-field {
+            color: white;
+            font-family: 'Open Sans', Arial, sans-serif;
+            font-size: 14px;
+            margin: 8px 0;
+        }
+        
+        .easel-illustration {
+            text-align: center;
+            margin-top: 15px;
+        }
+        
+        .easel-illustration img {
+            max-width: 100%;
+            height: auto;
+        }
+        
+        @media only screen and (max-width: 600px) {
+            .content-wrapper {
+                grid-template-columns: 1fr;
+            }
+            
+            .left-column, .right-column {
+                width: 100%;
+            }
+            
+            .sunflowers {
+                position: static;
+                margin: 20px auto;
+                width: 200px;
+            }
+            
+            .main-title {
+                font-size: 42px;
+                -webkit-text-stroke: 2px #5C8C6C;
+                text-stroke: 2px #5C8C6C;
+            }
+        }
+    </style>
+</head>
+<body>
+    <div class="email-container">
+        <!-- Header Section -->
+        <div class="header">
+            <div class="sunflowers">
+                <img src="sunflowers.png" alt="Three decorative sunflowers">
+            </div>
+            
+            <h1 class="main-title">LINGO CLUB</h1>
+            <h1 class="main-title">NEWSLETTER</h1>
+            <div class="date">MAY 2025</div>
+        </div>
+        
+        <!-- Main Content -->
+        <div class="content-wrapper">
+            <!-- Left Column -->
+            <div class="left-column">
+                <div class="section-banner">This Week</div>
+                <div class="content-box">
+                    <h3 class="subsection-title">How-To Corner</h3>
+                    <p class="body-text">
+                        Maximize the impact of your language exchange sessions by setting clear, achievable goals beforehand. For example, you might focus on using five new vocabulary words, practicing a specific grammar point, or simulating a real-life scenario like ordering at a restaurant. Establishing mutual objectives helps keep both learners engaged, ensures balanced participation, and leads to more meaningful progress over time.
+                    </p>
+                    
+                    <h3 class="subsection-title">Wisdom from the World</h3>
+                    <p class="proverb">"Petit à petit, l'oiseau fait son nid."</p>
+                    <p class="translation">Translation: "Little by little, the bird builds its nest."</p>
+                    <p class="body-text">
+                        This French proverb reminds us that progress takes time. Just like the bird building its nest, every small effort you make brings you closer to fluency. Keep pushing forward—each step matters!
+                    </p>
+                    
+                    <div class="books-globe-illustration">
+                        <img src="globe.png" alt="Stack of books with apple and globe">
+                    </div>
+                </div>
+            </div>
+            
+            <!-- Right Column -->
+            <div class="right-column">
+                <!-- Mini Challenge Section -->
+                <div class="section-banner">Mini Challenge</div>
+                <div class="content-box">
+                    <h3 class="subsection-title">Talk like a Local</h3>
+                    <p class="body-text">
+                        Ready to flex your vocab? Pick 3 new slang terms or everyday expressions in your target language and work them into your next convo. Whether you’re chatting with your tutor or a language partner, it’s your chance to sound less like a textbook and more like a local.
+                    </p>
+                </div>
+                
+                <!-- Tech Tips Section -->
+                <div class="section-banner">Tech Tips</div>
+                <div class="content-box">
+                    <p class="body-text">
+                        Use Knowt to turn your notes into AI-generated flashcards in seconds! It's a fast, easy way to review vocabulary in your target language and stay on track with your learning.
+                    </p>
+                </div>
+                
+                <!-- Contact Section -->
+                <div class="contact-banner">
+                    Questions? Comments? Concerns?
+                    <span class="main-text">Contact Us!</span>
+                </div>
+                <div class="chalkboard">
+                    <div class="contact-field">Phone:</div>
+                    <div class="contact-field">Email: support@lingoclub.com</div>
+                </div>
+            </div>
+        </div>
+    </div>
+</body>
+</html>
